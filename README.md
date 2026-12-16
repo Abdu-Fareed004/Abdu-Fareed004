@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/main/assets/github-banner.png" alt="Hassan Farid - Data Science, Machine Learning and Artificial Intelligence" width="100%">
+</p>
+<p align="center">
   <img src="./assets/github-banner.png" alt="Hassan Farid — Data Science, Machine Learning and Artificial Intelligence" width="100%" />
 </p>
 
