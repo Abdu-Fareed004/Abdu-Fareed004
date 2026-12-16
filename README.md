@@ -1,207 +1,193 @@
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/main/assets/github-banner.png" alt="Hassan Farid - Data Science, Machine Learning and Artificial Intelligence" width="100%">
+  <img src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/main/assets/github-banner.png" alt="Hassan Farid" width="100%">
 </p>
-  <p>
-    Building intelligent solutions through data, research and machine learning.
-  </p>
 
-  <p>
-    <a href="https://v0-farid-portfolio-updated.vercel.app/">Portfolio</a> •
-    <a href="https://github.com/Abdu-Fareed004">GitHub</a> •
-    <a href="https://www.kaggle.com/fareedhassan">Kaggle</a> •
-    <a href="https://www.linkedin.com/in/hassan-farid-99b9013b1">LinkedIn</a>
-  </p>
+<h1 align="center">Hassan Farid</h1>
 
-</div>
+<h3 align="center">
+  Data Science | Machine Learning | Artificial Intelligence
+</h3>
+
+<p align="center">
+  <em>Building intelligent solutions through data, research and machine learning.</em>
+</p>
+
+<p align="center">
+  <a href="https://v0-farid-portfolio-updated.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/Abdu-Fareed004">GitHub</a> •
+  <a href="https://www.kaggle.com/fareedhassan">Kaggle</a> •
+  <a href="https://www.linkedin.com/in/hassan-farid-99b9013b1">LinkedIn</a> •
+  <a href="https://x.com/therealfareed_4">X</a>
+</p>
 
 ---
 
-## About Me
+## 🧠 About Me
 
 I am a Data Scientist, Machine Learning and AI Engineer, and researcher interested in developing intelligent, data-driven solutions to real-world problems.
 
-My work focuses on applying machine learning, statistical modelling, explainable AI and Topological Data Analysis to complex datasets, with particular interests in healthcare, biomedical signals, predictive analytics and applied artificial intelligence.
+My work explores the intersection of machine learning, research and computational methods, with particular interests in healthcare AI, biomedical signal processing, Topological Data Analysis and predictive analytics.
 
-I enjoy combining research, experimentation and engineering to transform raw data into meaningful insights and practical solutions.
+I enjoy combining experimentation, analytical thinking and engineering to transform complex datasets into meaningful insights and practical solutions.
 
-**My professional interests include:**
+### 🔬 Research Focus
 
-- Applied Machine Learning and Artificial Intelligence
-- Topological Data Analysis (TDA)
+- Topological Data Analysis and Persistent Homology
 - Healthcare AI and Biomedical Signal Processing
 - Explainable and Interpretable Machine Learning
-- Predictive Analytics and Forecasting
-- Research-driven AI innovation
+- Predictive Modelling and Time-Series Forecasting
+- Applied Artificial Intelligence
+- Research-driven computational innovation
 
-## Research & Technical Focus
+---
 
-| Area | Focus |
+## 🛠️ Tools & Stack
+
+| Domain | Technologies |
 |---|---|
-| Topological Data Analysis | Persistent homology and topological feature analysis |
-| Healthcare AI | Machine learning for healthcare-related datasets |
-| Biomedical AI | ECG signal analysis and anomaly detection |
-| Predictive Modelling | Classification, regression and forecasting |
-| Explainable AI | Model interpretation and feature attribution |
-| Applied Research | Integrating mathematical and computational methods into ML workflows |
+| Programming | Python, SQL |
+| Data Analysis | NumPy, Pandas, Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, Logistic Regression, Random Forest, Gradient Boosting |
+| Explainable AI | SHAP, Model Interpretation |
+| Topological Computing | TDA, Persistent Homology, GUDHI |
+| Biomedical Computing | ECG Signal Analysis, Anomaly Detection |
+| Data Science Tools | Jupyter Notebook, Kaggle, VS Code |
+| Development | Git, GitHub, Streamlit |
 
-## Technical Skills
+### 💻 Technology Icons
 
-**Programming & Data Analysis**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Programming and development tools"/>
+</p>
 
-- Python
-- SQL
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SHAP-Explainable%20AI-6A5ACD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/GUDHI-Topological%20Data%20Analysis-008B8B?style=flat-square"/>
+</p>
 
-**Machine Learning & AI**
+---
 
-- Scikit-learn
-- Logistic Regression
-- Random Forest
-- Gradient Boosting
-- Model Evaluation
-- Feature Engineering
-- Explainable AI (SHAP)
+## 🗂️ Selected Projects
 
-**Research & Specialized Computing**
+My projects are organized around research exploration and practical applications of AI and machine learning.
 
-- Topological Data Analysis
-- Persistent Homology
-- GUDHI
-- Biomedical Signal Analysis
-- Anomaly Detection
-- Time Series Forecasting
-
-**Tools & Platforms**
-
-- Jupyter Notebook
-- Git and GitHub
-- Kaggle
-- VS Code
-- Streamlit
-
-## Featured Projects
-
-A selection of my completed research and applied machine learning projects.
-
-### 1. Research Projects
+### 🧬 Research
 
 **An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
 
 An investigation into integrating Topological Data Analysis with classical machine learning for breast cancer classification using the Wisconsin Diagnostic Breast Cancer dataset.
 
 - Domain: Healthcare AI and Topological Data Analysis
-- Focus: Persistent homology, topological features and classical ML integration.
-- Platform: Kaggle
+- Methods: Persistent homology, topological features and classical ML integration.
+- Dataset: Wisconsin Diagnostic Breast Cancer.
 
-[Explore Research Notebook](https://www.kaggle.com/code/fareedhassan/updated-tda-and-classical-ml-integration)
+[Explore Research Notebook →](https://www.kaggle.com/code/fareedhassan/updated-tda-and-classical-ml-integration)
 
-**Topological Anomaly Detection in ECG Signals**
+### 🤖 Applied AI & Machine Learning
 
-A biomedical signal analysis project applying topological methods to ECG data for anomaly detection.
+**1. Topological Anomaly Detection in ECG Signals**
 
-- Domain: Biomedical AI and Signal Processing
+A biomedical signal analysis project applying topological methods and machine learning to ECG data for anomaly detection.
+
 - Dataset: MIT-BIH Arrhythmia Database
-- Methods: Topological feature extraction and machine learning-based anomaly detection.
+- Focus: Topological feature extraction and anomaly detection.
 
-[Explore GitHub Repository](https://github.com/Abdu-Fareed004/Topological-Anomaly-Detection-in-ECG-Signals-REAL-MITBHBIH-Dataset)
+[Explore GitHub Repository →](https://github.com/Abdu-Fareed004/Topological-Anomaly-Detection-in-ECG-Signals-REAL-MITBHBIH-Dataset)
 
-### 2. Applied AI & Machine Learning
+**2. Explainable Diabetes Risk Prediction**
 
-**Explainable Diabetes Risk Prediction**
-
-A machine learning project investigating diabetes risk prediction through data preprocessing, model comparison and explainability.
+A machine learning project investigating diabetes risk prediction through preprocessing, model comparison and explainability.
 
 - Models: Logistic Regression and Random Forest
 - Evaluation: Cross-validation, ROC-AUC, recall, precision and specificity
 - Explainability: SHAP
 - Held-out Random Forest AUC: 0.82
 
-[GitHub Repository](https://github.com/Abdu-Fareed004/Diabetes-Predictions-ML) | [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/diabetes-predictions)
+[GitHub Repository](https://github.com/Abdu-Fareed004/Diabetes-Predictions-ML) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/diabetes-predictions)
 
 *Educational research project; not a clinically validated diagnostic system.*
 
-**Forecasting Nigerian Food Prices**
+**3. Forecasting Nigerian Food Prices**
 
-A time-series forecasting project exploring food price trends in Nigeria across selected staple commodities.
+A time-series forecasting project exploring price trends across selected staple food commodities in Nigeria.
 
 - Commodities: Rice, beans, garri and yam
 - Models: Last Value, SARIMA, Gradient Boosting and Seasonal Naive
 - Evaluation: MAE, RMSE and MASE
 - Best-performing baseline: Last Value model across the reported evaluation metrics.
 
-[GitHub Repository](https://github.com/Abdu-Fareed004/Nigeria-Food-Prices-Forecasting) | [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/food-prices-forcasting-in-ng)
+[GitHub Repository](https://github.com/Abdu-Fareed004/Nigeria-Food-Prices-Forecasting) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/food-prices-forcasting-in-ng)
 
-## Other Areas of Work
+---
 
-I also explore and develop projects involving:
+## 🚀 Other Areas of Development
+
+Additional areas I explore and plan to develop include:
 
 - Natural Language Processing
-- Student wellbeing analysis
-- Customer churn prediction
-- Financial fraud detection
-- Agricultural yield forecasting
-- Nigerian energy forecasting
+- Student Wellbeing Survey Analysis
+- Customer Churn Prediction
+- Financial Fraud Detection
+- Agricultural Yield Forecasting
+- Nigerian Energy Forecasting
 
-These represent additional development interests and planned work, not claims of completed projects.
+These are additional development interests and planned work, not claims of completed projects.
 
-## Research, Learning & Development
+---
+
+## 📚 Research, Learning & Development
 
 I believe in continuous learning through practical experimentation, research, technical writing and open-source collaboration.
 
 I use GitHub to document my development process, Kaggle to explore datasets and experiment with models, and my portfolio to present selected projects and research progress.
 
-## Technical Platforms
+---
 
-<div align="center">
+## 📊 GitHub Activity
 
-  <a href="https://github.com/Abdu-Fareed004">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.kaggle.com/fareedhassan">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="https://www.linkedin.com/in/hassan-farid-99b9013b1">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/therealfareed_4">
-    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/thereal_fareed">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-
-</div>
-
-## GitHub Activity
-
-<div align="center">
-
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Abdu-Fareed004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub statistics"/>
-
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdu-Fareed004&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used languages"/>
-
-</div>
+</p>
 
 ---
 
-## Connect With Me
+## 🌐 Connect
 
 I am open to research collaborations, technical discussions, learning opportunities and projects involving Data Science, Machine Learning and Artificial Intelligence.
 
-<div align="center">
+<p align="center">
+  <a href="https://v0-farid-portfolio-updated.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A7EA4?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Abdu-Fareed004">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.kaggle.com/fareedhassan">
+    <img src="https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/hassan-farid-99b9013b1">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-  **Let's build intelligent solutions through data and research.**
-
-  <a href="https://v0-farid-portfolio-updated.vercel.app/">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/hassan-farid-99b9013b1">LinkedIn</a> •
+<p align="center">
   <a href="https://x.com/therealfareed_4">X / Twitter</a> •
   <a href="https://www.instagram.com/thereal_fareed">Instagram</a>
+</p>
 
-  <br/>
+<p align="center">
+  <em>Building intelligent solutions, one model at a time.</em>
+</p>
 
-  <sub>Building intelligent solutions, one model at a time.</sub>
+---
 
-</div>
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
+</p>
