@@ -1,5 +1,6 @@
-![Hassan Farid — Data Science, Machine Learning and Artificial Intelligence](./assets/github-banner.png)
-  <h3>Data Scientist | Machine Learning & AI Engineer | Researcher</h3>
+<p align="center">
+  <img src="./assets/github-banner.png" alt="Hassan Farid — Data Science, Machine Learning and Artificial Intelligence" width="100%" />
+</p>
 
   <p>
     Building intelligent solutions through data, research and machine learning.
