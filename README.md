@@ -189,5 +189,9 @@ I am open to research collaborations, technical discussions, learning opportunit
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Abdu-Fareed004/Abdu-Fareed004/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </p>
