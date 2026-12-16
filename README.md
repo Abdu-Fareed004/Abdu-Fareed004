@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/github-banner.png" alt="Hassan Farid — Data Science, Machine Learning and Artificial Intelligence" width="100%" />
-</p>
+
 <!--
   Hassan Farid | GitHub Profile README
   Repository: Abdu-Fareed004/Abdu-Fareed004
