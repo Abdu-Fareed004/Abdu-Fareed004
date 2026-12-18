@@ -161,12 +161,31 @@ A time-series forecasting project exploring price trends across selected staple 
 </table>
 ---
 
+<table>
+<tr>
+<td width="30%" valign="top">
+<img src="assets/student-wellbeing-preview.png" width="100%" alt="Student Wellbeing NLP Project Preview">
+</td>
+<td width="70%" valign="top">
+
+**4. Student Wellbeing Survey Analysis Using NLP**
+
+An integrated NLP project exploring mental-health-related text through topic modelling, sentiment analysis and statistical analysis, with additional attention to English and Nigerian Pidgin preprocessing.
+
+- Topic Modelling: LDA and BERTopic
+- Sentiment Analysis: VADER and Twitter-RoBERTa
+- Techniques: Sentence Transformers, UMAP and HDBSCAN
+- Additional Analysis: Topic comparison, sentiment patterns and bootstrap confidence intervals
+
+[GitHub Repository](https://github.com/fareed-ai-ml-guy/Student-Wellbeing-Survey-Analysis-Using-NLP) • [Notebook](https://github.com/fareed-ai-ml-guy/Student-Wellbeing-Survey-Analysis-Using-NLP/blob/main/nlp-swb.ipynb)
+
+</td>
+</tr>
+</table>
 ## 🚀 Other Areas of Development
 
 Additional areas I explore and plan to develop include:
 
-- Natural Language Processing
-- Student Wellbeing Survey Analysis
 - Customer Churn Prediction
 - Financial Fraud Detection
 - Agricultural Yield Forecasting
@@ -200,7 +219,7 @@ I am open to research collaborations, technical discussions, learning opportunit
   <a href="https://v0-farid-portfolio-updated.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A7EA4?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
-  <a href="https://github.com/Abdu-Fareed004">
+  <a href="https://github.com/fareed-ai-ml-guy">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.kaggle.com/fareedhassan">
