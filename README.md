@@ -158,7 +158,6 @@ A time-series forecasting project exploring price trends across selected staple 
 </td>
 </tr>
 </table>
----
 
 <table>
 <tr>
@@ -169,12 +168,14 @@ A time-series forecasting project exploring price trends across selected staple 
 
 **4. Student Wellbeing Survey Analysis Using NLP**
 
-An integrated NLP project exploring mental-health-related text through topic modelling, sentiment analysis and statistical analysis, with additional attention to English and Nigerian Pidgin preprocessing.
+A completed NLP project exploring mental-health-related text through topic modelling, sentiment analysis and statistical analysis, with additional attention to English and Nigerian Pidgin preprocessing.
 
-- Topic Modelling: LDA and BERTopic
-- Sentiment Analysis: VADER and Twitter-RoBERTa
-- Techniques: Sentence Transformers, UMAP and HDBSCAN
-- Additional Analysis: Topic comparison, sentiment patterns and bootstrap confidence intervals
+- **Topic Modelling:** LDA and BERTopic
+- **Sentiment Analysis:** VADER and Twitter-RoBERTa
+- **Techniques:** Sentence Transformers, UMAP and HDBSCAN
+-**Additional Analysis:** Topic comparison, sentiment patterns and bootstrap confidence intervals
+
+**Dataset Note:** The public dataset used is a proxy source containing Reddit/Twitter-style posts, not a consented survey of Nigerian students. Findings should not be interpreted as evidence about Nigerian students or as clinical assessments.
 
 [GitHub Repository](https://github.com/fareed-ai-ml-guy/Student-Wellbeing-Survey-Analysis-Using-NLP) • [Notebook](https://github.com/fareed-ai-ml-guy/Student-Wellbeing-Survey-Analysis-Using-NLP/blob/main/nlp-swb.ipynb)
 
