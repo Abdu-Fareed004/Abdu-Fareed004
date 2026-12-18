@@ -77,7 +77,7 @@ My projects are organized around research exploration and practical applications
 
 ### 🧬 Research
 <p align="center">
-  <img src="assets/breast-cancer-preview.png" width="100%" alt="Breast Cancer Classification Project Preview">
+  <img src="assets/breast-cancer-preview.png" width="20%" alt="Breast Cancer Classification Project Preview">
 </p>
 **An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
 
@@ -91,7 +91,7 @@ An investigation into integrating Topological Data Analysis with classical machi
 
 ### 🤖 Applied AI & Machine Learning
 <p align="center">
-  <img src="assets/ecg-anomaly-preview.png" width="100%" alt="ECG Topological Anomaly Detection Project Preview">
+  <img src="assets/ecg-anomaly-preview.png" width="20%" alt="ECG Topological Anomaly Detection Project Preview">
 </p>
 
 **1. Topological Anomaly Detection in ECG Signals**
@@ -104,7 +104,7 @@ A biomedical signal analysis project applying topological methods and machine le
 [Explore GitHub Repository →](https://github.com/Abdu-Fareed004/Topological-Anomaly-Detection-in-ECG-Signals-REAL-MITBHBIH-Dataset)
 
 <p align="center">
-  <img src="assets/diabetes-prediction-preview.png" width="100%" alt="Explainable Diabetes Risk Prediction Project Preview">
+  <img src="assets/diabetes-prediction-preview.png" width="20%" alt="Explainable Diabetes Risk Prediction Project Preview">
 </p>
 **2. Explainable Diabetes Risk Prediction**
 
@@ -118,7 +118,7 @@ A machine learning project investigating diabetes risk prediction through prepro
 [GitHub Repository](https://github.com/Abdu-Fareed004/Diabetes-Predictions-ML) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/diabetes-predictions)
 
 <p align="center">
-  <img src="assets/nigerian-food-forecast-preview.png" width="100%" alt="Nigerian Food Price Forecasting Project Preview">
+  <img src="assets/nigerian-food-forecast-preview.png" width="20%" alt="Nigerian Food Price Forecasting Project Preview">
 </p>
 
 **3. Forecasting Nigerian Food Prices**
