@@ -76,9 +76,12 @@ I enjoy combining experimentation, analytical thinking and engineering to transf
 My projects are organized around research exploration and practical applications of AI and machine learning.
 
 ### 🧬 Research
-<p align="center">
-  <img src="assets/breast-cancer-preview.png" width="20%" alt="Breast Cancer Classification Project Preview">
-</p>
+<table>
+<tr>
+<td width="30%" valign="top">
+<img src="assets/breast-cancer-preview.png" width="100%" alt="Breast Cancer Classification Preview">
+</td>
+<td width="70%" valign="top">
 **An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
 
 An investigation into integrating Topological Data Analysis with classical machine learning for breast cancer classification using the Wisconsin Diagnostic Breast Cancer dataset.
@@ -88,6 +91,9 @@ An investigation into integrating Topological Data Analysis with classical machi
 - Dataset: Wisconsin Diagnostic Breast Cancer.
 
 [Explore Research Notebook →](https://www.kaggle.com/code/fareedhassan/updated-tda-and-classical-ml-integration)
+</td>
+</tr>
+</table>
 
 ### 🤖 Applied AI & Machine Learning
 <p align="center">
