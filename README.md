@@ -83,8 +83,8 @@ My projects are organized around research exploration and practical applications
 </td>
 <td width="70%" valign="top">
   
-****An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
-**
+  **1. An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
+  
 An investigation into integrating Topological Data Analysis with classical machine learning for breast cancer classification using the Wisconsin Diagnostic Breast Cancer dataset.
 
 - Domain: Healthcare AI and Topological Data Analysis
@@ -139,15 +139,15 @@ A machine learning project investigating diabetes risk prediction through prepro
 </table>
 
 
-
-**3. Forecasting Nigerian Food Prices**
 <table>
 <tr>
 <td width="30%" valign="top">
 <img src="assets/nigerian-food-forecast-preview.png" width="100%" alt="Nigerian Food Price Forecasting Preview">
 </td>
 <td width="70%" valign="top">
-
+  
+  **3. Forecasting Nigerian Food Prices**
+  
 A time-series forecasting project exploring price trends across selected staple food commodities in Nigeria.
 
 - Commodities: Rice, beans, garri and yam
