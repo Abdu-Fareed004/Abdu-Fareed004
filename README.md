@@ -22,7 +22,7 @@
 
 ---
 
-## 🧠 About Me
+🧠 About Me
 
 I am a Data Scientist, Machine Learning and AI Engineer, and researcher interested in developing intelligent, data-driven solutions to real-world problems.
 
@@ -30,7 +30,7 @@ My work explores the intersection of machine learning, research and computationa
 
 I enjoy combining experimentation, analytical thinking and engineering to transform complex datasets into meaningful insights and practical solutions.
 
-### 🔬 Research Focus
+🔬 Research Focus
 
 - Topological Data Analysis and Persistent Homology
 - Healthcare AI and Biomedical Signal Processing
@@ -41,7 +41,7 @@ I enjoy combining experimentation, analytical thinking and engineering to transf
 
 ---
 
-## 🛠️ Tools & Stack
+🛠️ Tools & Stack
 
 | Domain | Technologies |
 |---|---|
@@ -54,7 +54,7 @@ I enjoy combining experimentation, analytical thinking and engineering to transf
 | Data Science Tools | Jupyter Notebook, Kaggle, VS Code |
 | Development | Git, GitHub, Streamlit |
 
-### 💻 Technology Icons
+💻 Technology Icons
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Programming and development tools"/>
@@ -70,11 +70,11 @@ I enjoy combining experimentation, analytical thinking and engineering to transf
 
 ---
 
-## 🗂️ Selected Projects
+🗂️ Selected Projects
 
 My projects are organized around research exploration and practical applications of AI and machine learning.
 
-### 🧬 Research
+ 🧬 Research
 <table>
 <tr>
 <td width="30%" valign="top">
@@ -95,7 +95,7 @@ An investigation into integrating Topological Data Analysis with classical machi
 </tr>
 </table>
 
-### 🤖 Applied AI & Machine Learning
+ 🤖 Applied AI & Machine Learning
 
 <table>
 <tr>
@@ -195,14 +195,14 @@ These are additional development interests and planned work.
 
 ---
 
-## 📚 Research, Learning & Development
+ 📚 Research, Learning & Development
 
 I believe in continuous learning through practical experimentation, research, technical writing and open-source collaboration.
 
 
 ---
 
-## 📊 GitHub Activity
+ 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Abdu-Fareed004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub statistics"/>
@@ -241,7 +241,7 @@ I am open to research collaborations, technical discussions, learning opportunit
 
 ---
 
-## 🐍 Contribution Activity
+ 🐍 Contribution Activity
 
 <p align="center">
   <picture>
