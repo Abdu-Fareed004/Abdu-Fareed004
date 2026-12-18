@@ -82,8 +82,9 @@ My projects are organized around research exploration and practical applications
 <img src="assets/breast-cancer-preview.png" width="100%" alt="Breast Cancer Classification Preview">
 </td>
 <td width="70%" valign="top">
-**An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
-
+  
+****An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
+**
 An investigation into integrating Topological Data Analysis with classical machine learning for breast cancer classification using the Wisconsin Diagnostic Breast Cancer dataset.
 
 - Domain: Healthcare AI and Topological Data Analysis
@@ -96,9 +97,13 @@ An investigation into integrating Topological Data Analysis with classical machi
 </table>
 
 ### 🤖 Applied AI & Machine Learning
-<p align="center">
-  <img src="assets/ecg-anomaly-preview.png" width="20%" alt="ECG Topological Anomaly Detection Project Preview">
-</p>
+
+<table>
+<tr>
+<td width="30%" valign="top">
+<img src="assets/ecg-anomaly-preview.png" width="100%" alt="ECG Anomaly Detection Preview">
+</td>
+<td width="70%" valign="top">
 
 **1. Topological Anomaly Detection in ECG Signals**
 
@@ -108,11 +113,18 @@ A biomedical signal analysis project applying topological methods and machine le
 - Focus: Topological feature extraction and anomaly detection.
 
 [Explore GitHub Repository →](https://github.com/Abdu-Fareed004/Topological-Anomaly-Detection-in-ECG-Signals-REAL-MITBHBIH-Dataset)
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="assets/diabetes-prediction-preview.png" width="20%" alt="Explainable Diabetes Risk Prediction Project Preview">
-</p>
-**2. Explainable Diabetes Risk Prediction**
+<table>
+<tr>
+<td width="30%" valign="top">
+<img src="assets/diabetes-prediction-preview.png" width="100%" alt="Diabetes Risk Prediction Preview">
+</td>
+<td width="70%" valign="top">
+
+  **2. Explainable Diabetes Risk Prediction**
 
 A machine learning project investigating diabetes risk prediction through preprocessing, model comparison and explainability.
 
@@ -122,12 +134,19 @@ A machine learning project investigating diabetes risk prediction through prepro
 - Held-out Random Forest AUC: 0.82
 
 [GitHub Repository](https://github.com/Abdu-Fareed004/Diabetes-Predictions-ML) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/diabetes-predictions)
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="assets/nigerian-food-forecast-preview.png" width="20%" alt="Nigerian Food Price Forecasting Project Preview">
-</p>
+
 
 **3. Forecasting Nigerian Food Prices**
+<table>
+<tr>
+<td width="30%" valign="top">
+<img src="assets/nigerian-food-forecast-preview.png" width="100%" alt="Nigerian Food Price Forecasting Preview">
+</td>
+<td width="70%" valign="top">
 
 A time-series forecasting project exploring price trends across selected staple food commodities in Nigeria.
 
@@ -137,7 +156,9 @@ A time-series forecasting project exploring price trends across selected staple 
 - Best-performing baseline: Last Value model across the reported evaluation metrics.
 
 [GitHub Repository](https://github.com/Abdu-Fareed004/Nigeria-Food-Prices-Forecasting) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/food-prices-forcasting-in-ng)
-
+</td>
+</tr>
+</table>
 ---
 
 ## 🚀 Other Areas of Development
