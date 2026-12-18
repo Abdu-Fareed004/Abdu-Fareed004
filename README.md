@@ -76,7 +76,9 @@ I enjoy combining experimentation, analytical thinking and engineering to transf
 My projects are organized around research exploration and practical applications of AI and machine learning.
 
 ### 🧬 Research
-
+<p align="center">
+  <img src="assets/breast-cancer-preview.png" width="100%" alt="Breast Cancer Classification Project Preview">
+</p>
 **An Integrated Topological and Machine Learning Approach for Breast Cancer Classification**
 
 An investigation into integrating Topological Data Analysis with classical machine learning for breast cancer classification using the Wisconsin Diagnostic Breast Cancer dataset.
@@ -88,6 +90,9 @@ An investigation into integrating Topological Data Analysis with classical machi
 [Explore Research Notebook →](https://www.kaggle.com/code/fareedhassan/updated-tda-and-classical-ml-integration)
 
 ### 🤖 Applied AI & Machine Learning
+<p align="center">
+  <img src="assets/ecg-anomaly-preview.png" width="100%" alt="ECG Topological Anomaly Detection Project Preview">
+</p>
 
 **1. Topological Anomaly Detection in ECG Signals**
 
@@ -98,6 +103,9 @@ A biomedical signal analysis project applying topological methods and machine le
 
 [Explore GitHub Repository →](https://github.com/Abdu-Fareed004/Topological-Anomaly-Detection-in-ECG-Signals-REAL-MITBHBIH-Dataset)
 
+<p align="center">
+  <img src="assets/diabetes-prediction-preview.png" width="100%" alt="Explainable Diabetes Risk Prediction Project Preview">
+</p>
 **2. Explainable Diabetes Risk Prediction**
 
 A machine learning project investigating diabetes risk prediction through preprocessing, model comparison and explainability.
@@ -109,7 +117,9 @@ A machine learning project investigating diabetes risk prediction through prepro
 
 [GitHub Repository](https://github.com/Abdu-Fareed004/Diabetes-Predictions-ML) • [Kaggle Notebook](https://www.kaggle.com/code/fareedhassan/diabetes-predictions)
 
-*Educational research project; not a clinically validated diagnostic system.*
+<p align="center">
+  <img src="assets/nigerian-food-forecast-preview.png" width="100%" alt="Nigerian Food Price Forecasting Project Preview">
+</p>
 
 **3. Forecasting Nigerian Food Prices**
 
@@ -135,7 +145,7 @@ Additional areas I explore and plan to develop include:
 - Agricultural Yield Forecasting
 - Nigerian Energy Forecasting
 
-These are additional development interests and planned work, not claims of completed projects.
+These are additional development interests and planned work.
 
 ---
 
@@ -143,7 +153,6 @@ These are additional development interests and planned work, not claims of compl
 
 I believe in continuous learning through practical experimentation, research, technical writing and open-source collaboration.
 
-I use GitHub to document my development process, Kaggle to explore datasets and experiment with models, and my portfolio to present selected projects and research progress.
 
 ---
 
